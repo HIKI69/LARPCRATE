@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #08080a;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #1f1f26;
+    border-radius: 2px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #dc2626;
+  }
+}
+

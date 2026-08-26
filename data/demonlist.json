@@ -1,0 +1,16 @@
+{
+  "levels": [],
+  "users": [
+    {
+      "id": "usr_admin",
+      "username": "admin",
+      "passwordHash": "$2a$10$tZ2y8s2g2fU9Y6g2N1g3Oe0X1y8uW7m8I5c7O3b8u6o4p1v5e8w9i",
+      "role": "admin",
+      "country": "🇷🇺",
+      "bio": "Administrator of Larpcrate",
+      "youtubeUrl": "https://youtube.com",
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    }
+  ],
+  "records": []
+}
